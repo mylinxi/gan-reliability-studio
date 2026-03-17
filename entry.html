@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GaN AI 工作台快捷入口</title>
+  <meta
+    name="description"
+    content="GaN 器件测试 AI 分析工作台快捷入口，可快速区分新版工作台与旧版原型。"
+  >
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --text: #18263d;
+      --muted: #64748b;
+      --line: #e5eaf2;
+      --primary: #1f365c;
+      --secondary: #1f8a9e;
+      --shadow: 0 24px 60px rgba(19, 39, 70, 0.12);
+      --radius: 24px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "PingFang SC", "Source Han Sans SC", "Microsoft YaHei UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(31, 138, 158, 0.12), transparent 24%),
+        linear-gradient(180deg, #f8fbff 0%, #f6f8fb 100%);
+      display: grid;
+      place-items: center;
+      padding: 32px;
+    }
+
+    .entry-shell {
+      width: min(1100px, 100%);
+      display: grid;
+      gap: 24px;
+    }
+
+    .hero,
+    .cards,
+    .tips {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      padding: 36px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--secondary);
+    }
+
+    h1,h2,h3,p { margin-top: 0; }
+
+    .hero h1 {
+      margin-bottom: 12px;
+      font-size: clamp(2rem, 4vw, 3.25rem);
+      line-height: 1.08;
+    }
+
+    .hero p:last-child {
+      margin-bottom: 0;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 68ch;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      overflow: hidden;
+    }
+
+    .card {
+      padding: 28px;
+      border-right: 1px solid var(--line);
+    }
+
+    .card:last-child {
+      border-right: 0;
+    }
+
+    .badge {
+      display: inline-flex;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(31, 138, 158, 0.12);
+      color: var(--secondary);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .card p {
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+
+    .button-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .button-secondary {
+      background: #fff;
+      color: var(--primary);
+      border-color: var(--line);
+    }
+
+    .tips {
+      padding: 24px 28px;
+    }
+
+    .tips ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .tips li + li {
+      margin-top: 8px;
+    }
+
+    code {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eef4fa;
+      color: var(--primary);
+      font-family: Consolas, monospace;
+      font-size: 0.92em;
+    }
+
+    @media (max-width: 860px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .card:last-child {
+        border-bottom: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="entry-shell">
+    <section class="hero">
+      <p class="eyebrow">GaN AI Workbench Entry</p>
+      <h1>GaN 器件测试 AI 分析工作台</h1>
+      <p>
+        这是新的快捷入口页。你可以在这里直接区分“新版工作台”和“旧版原型”，避免再误打开旧页面后感觉没有变化。
+      </p>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <span class="badge">推荐入口</span>
+        <h2>进入新版工作台</h2>
+        <p>
+          如果你已经构建了新版前端并启动了 Node 服务，请直接打开新版工作台。
+        </p>
+        <div class="actions">
+          <a class="button button-primary" href="http://127.0.0.1:3000">打开新版工作台</a>
+          <a class="button button-secondary" href="./web/index.html">查看新版前端入口</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="badge">旧版入口</span>
+        <h2>继续看旧版原型</h2>
+        <p>
+          如果你只是想临时对比当前旧页面，可以继续打开旧版根级首页。
+        </p>
+        <div class="actions">
+          <a class="button button-secondary" href="./index.html">打开旧版页面</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="tips">
+      <p class="eyebrow">How To Use</p>
+      <ul>
+        <li>先在 <code>web/</code> 目录执行 <code>npm install</code>。</li>
+        <li>再执行 <code>npm run build</code>。</li>
+        <li>然后在项目根目录执行 <code>npm start</code>。</li>
+        <li>浏览器打开 <code>http://127.0.0.1:3000</code>，即可看到新版工作台。</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

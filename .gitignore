@@ -1,0 +1,15 @@
+.env
+.env.local
+.env.*.local
+node_modules/
+web/node_modules/
+data/
+output/
+uploads/
+*.log
+*.err.log
+__pycache__/
+*.pyc
+web/*.tsbuildinfo
+web/shell-write-test.txt
+徐州数据/
