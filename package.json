@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "GaN 功率器件可靠性分析助手的 Node 后端与静态站点。",
+  "description": "面向 GaN 功率器件静态与可靠性测试的数据分析工作台，支持上传、预清洗、图表生成与 AI 辅助分析。",
   "scripts": {
     "start": "node server/index.js",
     "dev": "node server/index.js",
